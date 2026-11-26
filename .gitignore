@@ -5,3 +5,5 @@ opencode.json
 .DS_Store
 _*.html
 *.tmp
+ANIMATIONS.md
+.nojekyll
